@@ -1,0 +1,15 @@
+{
+  "name": "criminal-data-detector",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Criminal Data Detector full-stack app",
+  "scripts": {
+    "install:backend": "npm install --prefix backend",
+    "install:frontend": "npm install --prefix frontend",
+    "build:frontend": "npm run build --prefix frontend",
+    "start": "node backend/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
