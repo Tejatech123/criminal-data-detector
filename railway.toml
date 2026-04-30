@@ -1,0 +1,14 @@
+[build]
+  builder = "NIXPACKS"
+  buildCommand = "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend"
+
+[deploy]
+  startCommand = "node backend/server.js"
+  healthcheckPath = "/api/health"
+  restartPolicyType = "ON_FAILURE"
+
+[[services]]
+  [services.variables]
+    NODE_ENV = "production"
+    DATABASE_PATH = "/data/criminal_detector.db"
+    UPLOADS_DIR = "/data/uploads"
